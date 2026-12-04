@@ -10,7 +10,7 @@ Sockets Links.
 4. Send and receive the message using the send function in socket.
 ## PROGRAM
 
-** Client.py
+## Client.py :
 ```
 import socket 
 s=socket.socket() 
@@ -20,7 +20,7 @@ while True:
     s.send(msg.encode()) 
     print("Server > ",s.recv(1024).decode()) 
 ```
-** Server.py**
+## Server.py :
 ```
 import socket 
 s=socket.socket() 
